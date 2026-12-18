@@ -1,11 +1,11 @@
 <p align="center">
-  <a href="https://portfolio-xi-liart-19.vercel.app">
+  <a href="https://rajatpandey27.vercel.app">
     <img src="./assets/banner.svg" alt="Rajat Pandey · Cloud & Full-Stack Developer" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://portfolio-xi-liart-19.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0B1730?style=for-the-badge&logo=vercel&logoColor=CFE8F5" alt="Portfolio" /></a>
+  <a href="https://rajatpandey27.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0B1730?style=for-the-badge&logo=vercel&logoColor=CFE8F5" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/rajat-pandey-343b9428b"><img src="https://img.shields.io/badge/LinkedIn-0B1730?style=for-the-badge&logo=linkedin&logoColor=8FD3FF" alt="LinkedIn" /></a>
   <a href="mailto:rajatpandey27119@gmail.com"><img src="https://img.shields.io/badge/Email-0B1730?style=for-the-badge&logo=gmail&logoColor=F4A86E" alt="Email" /></a>
 </p>
