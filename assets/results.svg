@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 160" width="1080" height="160" font-family="monospace" text-anchor="middle">
+<rect width="1080" height="160" rx="18" fill="#17110e"/>
+<path d="M360 26v108m360-108v108" stroke="#664024" stroke-width="2"/>
+<g fill="#ffb457" font-size="19" letter-spacing="2"><text x="180" y="36">NOURISHNET</text><text x="540" y="36">FRAUDLENS</text><text x="900" y="36">SMARTKHET</text></g>
+<g fill="#fff0db" font-size="49" font-weight="bold"><text x="180" y="95">1,867.9 kg</text><text x="540" y="95">550</text><text x="900" y="95">~4 ms</text></g>
+<g fill="#efceb4" font-size="21"><text x="180" y="132">in 9 simulations</text><text x="540" y="132">synthetic claims</text><text x="900" y="132">local decision time</text></g>
+</svg>
